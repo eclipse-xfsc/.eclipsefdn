@@ -1412,5 +1412,14 @@ orgs.newOrg('technology.xfsc', 'eclipse-xfsc') {
         'convoy-demonstrator',
       ],
     },
+
+    newXFSCRepo('facis-multi-party-sla-demonstrator') {
+      description: 'A FACIS demonstrator for managing, negotiating, and monitoring service-level agreements across multiple providers.',
+      topics: [
+        'facis',
+        'sla',
+        'multi-party-sla-demonstrator',
+      ],
+    },
   ],
 }
